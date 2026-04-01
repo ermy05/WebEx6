@@ -1,0 +1,36 @@
+{
+  "questions": [
+    { "id": 1, "category": "Math", "difficulty": "Easy", "question": "What is the square root of 64?", "options": ["6", "7", "8", "9"], "correctAnswer": 2 },
+    { "id": 2, "category": "Math", "difficulty": "Easy", "question": "What is 15% of 200?", "options": ["20", "25", "30", "35"], "correctAnswer": 2 },
+    { "id": 3, "category": "Technology", "difficulty": "Easy", "question": "What does 'CPU' stand for?", "options": ["Central Process Unit", "Computer Personal Unit", "Central Processing Unit", "Central Processor Unifier"], "correctAnswer": 2 },
+    { "id": 4, "category": "Technology", "difficulty": "Easy", "question": "Which of these is an input device?", "options": ["Monitor", "Speaker", "Keyboard", "Printer"], "correctAnswer": 2 },
+    { "id": 5, "category": "Science", "difficulty": "Easy", "question": "Which gas do plants absorb from the atmosphere?", "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"], "correctAnswer": 2 },
+    { "id": 6, "category": "Science", "difficulty": "Easy", "question": "What is the largest organ in the human body?", "options": ["Heart", "Lungs", "Liver", "Skin"], "correctAnswer": 3 },
+    { "id": 7, "category": "Math", "difficulty": "Easy", "question": "How many sides does a hexagon have?", "options": ["5", "6", "7", "8"], "correctAnswer": 1 },
+    { "id": 8, "category": "Technology", "difficulty": "Easy", "question": "What is the primary language used to style web pages?", "options": ["HTML", "Python", "CSS", "SQL"], "correctAnswer": 2 },
+    { "id": 9, "category": "Science", "difficulty": "Easy", "question": "Which planet is closest to the Sun?", "options": ["Venus", "Mars", "Mercury", "Earth"], "correctAnswer": 2 },
+    { "id": 10, "category": "Math", "difficulty": "Easy", "question": "What is the value of Pi rounded to two decimal places?", "options": ["3.12", "3.14", "3.16", "3.18"], "correctAnswer": 1 },
+
+    { "id": 11, "category": "Math", "difficulty": "Medium", "question": "What is the result of 2 to the power of 5?", "options": ["10", "16", "32", "64"], "correctAnswer": 2 },
+    { "id": 12, "category": "Math", "difficulty": "Medium", "question": "In a right-angled triangle, what is the side opposite the right angle called?", "options": ["Adjacent", "Hypotenuse", "Opposite", "Radius"], "correctAnswer": 1 },
+    { "id": 13, "category": "Technology", "difficulty": "Medium", "question": "Which protocol is used to secure data transmission over the internet?", "options": ["HTTP", "HTTPS", "FTP", "SMTP"], "correctAnswer": 1 },
+    { "id": 14, "category": "Technology", "difficulty": "Medium", "question": "What is the binary representation of the decimal number 10?", "options": ["1001", "1010", "1100", "1111"], "correctAnswer": 1 },
+    { "id": 15, "category": "Science", "difficulty": "Medium", "question": "Which part of the cell is known as the 'powerhouse'?", "options": ["Nucleus", "Ribosome", "Mitochondria", "Cytoplasm"], "correctAnswer": 2 },
+    { "id": 16, "category": "Science", "difficulty": "Medium", "question": "What is the chemical formula for Methane?", "options": ["CH4", "CO2", "H2O", "NH3"], "correctAnswer": 0 },
+    { "id": 17, "category": "Math", "difficulty": "Medium", "question": "If x + 5 = 12, what is the value of 2x?", "options": ["7", "14", "10", "12"], "correctAnswer": 1 },
+    { "id": 18, "category": "Technology", "difficulty": "Medium", "question": "Who is the co-founder of Microsoft alongside Bill Gates?", "options": ["Steve Jobs", "Paul Allen", "Mark Zuckerberg", "Larry Page"], "correctAnswer": 1 },
+    { "id": 19, "category": "Science", "difficulty": "Medium", "question": "At what temperature does water freeze in Fahrenheit?", "options": ["0°F", "32°F", "100°F", "212°F"], "correctAnswer": 1 },
+    { "id": 20, "category": "Math", "difficulty": "Medium", "question": "How many degrees are in a full circle?", "options": ["90", "180", "270", "360"], "correctAnswer": 3 },
+
+    { "id": 21, "category": "Math", "difficulty": "Hard", "question": "What is the derivative of $x^2$ with respect to $x$?", "options": ["x", "2", "2x", "x/2"], "correctAnswer": 2 },
+    { "id": 22, "category": "Math", "difficulty": "Hard", "question": "What is the sum of the interior angles of a pentagon?", "options": ["360°", "540°", "720°", "900°"], "correctAnswer": 1 },
+    { "id": 23, "category": "Technology", "difficulty": "Hard", "question": "Which data structure operates on a 'Last In, First Out' (LIFO) principle?", "options": ["Queue", "Array", "Stack", "Linked List"], "correctAnswer": 2 },
+    { "id": 24, "category": "Technology", "difficulty": "Hard", "question": "What is the maximum number of IP addresses available in IPv4?", "options": ["4.3 billion", "1 trillion", "340 undecillion", "100 million"], "correctAnswer": 0 },
+    { "id": 25, "category": "Science", "difficulty": "Hard", "question": "What is the speed of light in a vacuum approximately?", "options": ["150,000 km/s", "300,000 km/s", "450,000 km/s", "600,000 km/s"], "correctAnswer": 1 },
+    { "id": 26, "category": "Science", "difficulty": "Hard", "question": "Which law of thermodynamics states that entropy always increases in an isolated system?", "options": ["First Law", "Second Law", "Third Law", "Zeroth Law"], "correctAnswer": 1 },
+    { "id": 27, "category": "Math", "difficulty": "Hard", "question": "What is the value of $\\log_{10}(1000)$?", "options": ["1", "2", "3", "4"], "correctAnswer": 2 },
+    { "id": 28, "category": "Technology", "difficulty": "Hard", "question": "In what year was the first version of the Linux kernel released?", "options": ["1985", "1991", "1995", "1998"], "correctAnswer": 1 },
+    { "id": 29, "category": "Science", "difficulty": "Hard", "question": "What is the atomic number of Gold?", "options": ["47", "79", "82", "92"], "correctAnswer": 1 },
+    { "id": 30, "category": "Science", "difficulty": "Hard", "question": "Which scientist proposed the Uncertainty Principle?", "options": ["Albert Einstein", "Niels Bohr", "Werner Heisenberg", "Erwin Schrödinger"], "correctAnswer": 2 }
+  ]
+}
