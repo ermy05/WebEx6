@@ -28,27 +28,8 @@ export default class ScoreManager {
         const data = { userName: username, userScore: this.score };
         this.leaderBoard.push(data);
     }
-    renderLeaderboard() {
-        const renderDiv = document.getElementById("rendering-area");
-        if (renderDiv) {
-            renderDiv.classList.add('score-table');
-            const sorted = [...this.leaderBoard].sort((a, b) => b.userScore - a.userScore);
-            renderDiv.innerHTML = `
-                <table>
-                    <thead>
-                        <tr><th>User</th><th>Score</th></tr>
-                    </thead>
-                    <tbody>
-                        ${sorted.map(entry => `
-                            <tr>
-                                <td>${entry.userName}</td>
-                                <td>${entry.userScore}</td>
-                            </tr>
-                        `).join('')}
-                    </tbody>
-                </table>
-            `;
-        }
+    getLeaderBoard() {
+        return this.leaderBoard;
     }
 }
 //# sourceMappingURL=scores.js.map

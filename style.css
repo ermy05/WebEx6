@@ -28,6 +28,8 @@ div {
 }
 
 #button0 {
+    width: 100%;
+    max-width: 500px;
     padding: 10px 20px;
     background-color: #e24a4a;
     color: white;
@@ -40,6 +42,8 @@ div {
 }
 
 #button1 {
+    width: 100%;
+    max-width: 500px;
     padding: 10px 20px;
     background-color: #f7e928;
     color: white;
@@ -52,6 +56,8 @@ div {
 }
 
 #button2 {
+    width: 100%;
+    max-width: 500px;
     padding: 10px 20px;
     background-color: #4A90E2;
     color: white;
@@ -64,6 +70,8 @@ div {
 }
 
 #button3 {
+    width: 100%;
+    max-width: 500px;
     padding: 10px 20px;
     background-color: #4ae257;
     color: white;

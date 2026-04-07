@@ -67,13 +67,11 @@ export default class UIManager {
         const correctIndex = currentQuestion.correctAnswer;
         const questionDifficulty = currentQuestion.difficulty;
         if (selectedIndex == correctIndex) {
-            //score up
             this.scoreManager.incrementScore(questionDifficulty);
             console.log("correctly selected");
         }
         this.currentQuestionIndex++;
         if (this.currentQuestionIndex == 5) {
-            //create 2 buttons and chose to add a new player or show score board with current player list
             const saveScoreToLeaderboard = document.createElement('button');
             saveScoreToLeaderboard.innerHTML = "Save Score to Leaderboard";
             saveScoreToLeaderboard.classList.add('button');
@@ -84,17 +82,32 @@ export default class UIManager {
                 this.createUsernameField();
             });
             return;
-            //--------------------------------------------------------------------------------------------/
         }
         this.renderQuestion();
     }
     renderLeaderBoard() {
         this.clearRenderDiv();
         const renderDiv = document.getElementById("rendering-area");
-        const score = document.createElement('div');
-        score.innerHTML = "Your Score: " + this.scoreManager.getScore();
+        const leaderBoardData = this.scoreManager.getLeaderBoard();
+        const leaderBoard = document.createElement('div');
         if (renderDiv) {
-            renderDiv.appendChild(score);
+            renderDiv.classList.add('score-table');
+            const sorted = [...leaderBoardData].sort((a, b) => b.userScore - a.userScore);
+            renderDiv.innerHTML = `
+                <table>
+                    <thead>
+                        <tr><th>User</th><th>Score</th></tr>
+                    </thead>
+                    <tbody>
+                        ${sorted.map(entry => `
+                            <tr>
+                                <td>${entry.userName}</td>
+                                <td>${entry.userScore}</td>
+                            </tr>
+                        `).join('')}
+                    </tbody>
+                </table>
+            `;
         }
     }
     createUsernameField() {
@@ -114,7 +127,7 @@ export default class UIManager {
             const username = nameInput.value.trim();
             if (username != "") {
                 this.scoreManager.saveScore(username);
-                this.scoreManager.renderLeaderboard();
+                this.renderLeaderBoard();
                 this.addPlayAgainButton();
                 nameInput.value = "";
                 this.scoreManager.score = 0;
